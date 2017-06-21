@@ -4,11 +4,11 @@ This is the installation page of github-essentials.
 
 Here's how to get started. For alternative methods, go [[here|Installation#alternative-methods]].
 
-#Contribute
+# Contribute
 
 For contributions see the [[Contributing]] guide.
 
-#Alternative Methods
+# Alternative Methods
 
 Here is a list of alternative installation methods.
 
